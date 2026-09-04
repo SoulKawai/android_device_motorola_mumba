@@ -15,6 +15,9 @@ PRODUCT_SHIPPING_API_LEVEL := 36
 TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
 
+# Dex-pre-opt exclusions
+$(call add-product-dex-preopt-module-config,MotoSignatureApp,disable)
+
 # Display
 TARGET_SCREEN_DENSITY := 390
 
@@ -78,3 +81,6 @@ $(call inherit-product, vendor/motorola/mumba/mumba-vendor.mk)
 
 # Wi-Fi
 TARGET_WIFI_VARIANTS := adrastea
+
+# MotCamera
+$(call inherit-product-if-exists, vendor/motorola/mumba-motcamera/mumba-motcamera-vendor.mk)
