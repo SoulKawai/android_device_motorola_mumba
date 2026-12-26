@@ -13,6 +13,11 @@ $(call inherit-product, device/motorola/mumba/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+MISTOS_MAINTAINER := Vexorican
+WITH_GMS := true
+TARGET_SUPPORTS_QUICK_TAP := true
+WITH_BCR := true
+
 PRODUCT_NAME := lineage_mumba
 PRODUCT_DEVICE := mumba
 PRODUCT_MANUFACTURER := motorola
